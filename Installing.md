@@ -1,12 +1,14 @@
-## Releases
-[![Release](https://img.shields.io/github/release/inuits/ux-tracking-backend/all.svg)](https://github.com/inuits/ux-tracking-backend/releases)  
-We provide releases of stable builds (currently pre-release). Simply download them and run as follows
+## Cloning and running
+You can clone the repo, install the requirements using `requirements.txt` and run it with `python run.py`
 ```bash
-./ux-tracking-backend
+git clone https://github.com/inuits/ux-tracking-backend.git
+cd ux-tracking-backend
+pip install -r requirements.txt
+python run.py
 ```
 
-## Package yourself
-If you want to package the script yourself, simply install pyinstaller by running
+## Package it
+If you want to package the script, simply install pyinstaller by running
 ```
 pip install pyinstaller
 ```
